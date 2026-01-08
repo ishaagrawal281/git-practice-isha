@@ -1,0 +1,3 @@
+Name: Isha Agrawal
+Favorite Programming Language: cpp
+What I learned in this lesson: I learned the basics of Git, including creating repositories, making commits, and pushing code to GitHub.
